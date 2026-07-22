@@ -1,0 +1,50 @@
+# Discord webhook URL — create one in your Discord server:
+# Server Settings -> Integrations -> Webhooks -> New Webhook -> Copy URL
+discord_webhook_url: "https://discord.com/api/webhooks/1525340891005325382/CxP0EWe8AH_Ak8irR4F6ydjdPM0OpfSnIFBRv1_ud9Q46-2k-Emef-YoSc5pWCnpOX69"
+
+# How often to run all checks, in seconds
+check_interval_seconds: 60
+
+targets:
+  - name: "SN Router"
+    type: ping
+    target: "192.168.3.1"
+    timeout: 3
+
+  - name: "TrueNAS"
+    type: ping
+    target: "192.168.3.15"
+    timeout: 3
+
+  - name: "SN-AD"
+    type: ping
+    target: "192.168.3.11"
+    timeout: 3
+
+  - name: "Sonarr"
+    type: http
+    target: "http://192.168.3.11:8989/"
+    timeout: 5
+    # expected_status: 200   # optional, defaults to "any status < 400"
+
+  - name: "Radarr"
+    type: http
+    target: "http://192.168.3.11:7878/"
+    timeout: 5
+
+  - name: "SabNZB"
+    type: http
+    target: "http://192.168.3.11:8080/sabnzbd/login/"
+    timeout: 5
+    
+  - name: "PiHole"
+    type: http
+    target: "http://192.168.3.244/admin/login.php"
+    timeout: 5
+    
+  - name: "Portainer"
+    type: http
+    target: "https://192.168.3.244:9443"
+    timeout: 5    
+    verify_ssl: false
+    

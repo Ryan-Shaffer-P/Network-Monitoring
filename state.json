@@ -1,0 +1,46 @@
+{
+  "Home Router": {
+    "up": true,
+    "last_checked": "2026-07-22T01:28:12.839215+00:00"
+  },
+  "TrueNAS": {
+    "up": true,
+    "last_checked": "2026-07-22T17:28:01.885099+00:00",
+    "last_reason": "ping ok"
+  },
+  "SN-AD": {
+    "up": true,
+    "last_checked": "2026-07-22T17:28:01.886855+00:00",
+    "last_reason": "ping ok"
+  },
+  "Sonarr": {
+    "up": true,
+    "last_checked": "2026-07-22T17:28:01.891029+00:00",
+    "last_reason": "status 401"
+  },
+  "Radarr": {
+    "up": true,
+    "last_checked": "2026-07-22T17:28:01.895551+00:00",
+    "last_reason": "status 401"
+  },
+  "SabNZB": {
+    "up": true,
+    "last_checked": "2026-07-22T17:28:01.900328+00:00",
+    "last_reason": "status 200"
+  },
+  "PiHole": {
+    "up": true,
+    "last_checked": "2026-07-22T17:28:01.905821+00:00",
+    "last_reason": "status 200"
+  },
+  "Portainer": {
+    "up": true,
+    "last_checked": "2026-07-22T17:28:01.919944+00:00",
+    "last_reason": "status 200"
+  },
+  "SN Router": {
+    "up": true,
+    "last_checked": "2026-07-22T17:28:01.883062+00:00",
+    "last_reason": "ping ok"
+  }
+}

@@ -1,0 +1,71 @@
+2026-07-22 13:00:33 [INFO] SN Router: UP — ping ok
+2026-07-22 13:00:33 [INFO] TrueNAS: UP — ping ok
+2026-07-22 13:00:33 [INFO] SN-AD: UP — ping ok
+2026-07-22 13:00:33 [DEBUG] Starting new HTTP connection (1): 192.168.3.11:8989
+2026-07-22 13:00:33 [DEBUG] http://192.168.3.11:8989 "GET / HTTP/1.1" 401 0
+2026-07-22 13:00:33 [INFO] Sonarr: UP — status 401
+2026-07-22 13:00:33 [DEBUG] Starting new HTTP connection (1): 192.168.3.11:7878
+2026-07-22 13:00:33 [DEBUG] http://192.168.3.11:7878 "GET / HTTP/1.1" 401 0
+2026-07-22 13:00:33 [INFO] Radarr: UP — status 401
+2026-07-22 13:00:33 [DEBUG] Starting new HTTP connection (1): 192.168.3.11:8080
+2026-07-22 13:00:33 [DEBUG] http://192.168.3.11:8080 "GET /sabnzbd/login/ HTTP/1.1" 200 1825
+2026-07-22 13:00:33 [INFO] SabNZB: UP — status 200
+2026-07-22 13:00:33 [DEBUG] Starting new HTTP connection (1): 192.168.3.244:80
+2026-07-22 13:00:33 [DEBUG] http://192.168.3.244:80 "GET /admin/login.php HTTP/1.1" 200 7106
+2026-07-22 13:00:33 [INFO] PiHole: UP — status 200
+2026-07-22 13:00:33 [DEBUG] Starting new HTTPS connection (1): 192.168.3.244:9443
+2026-07-22 13:00:33 [WARNING] Portainer: DOWN — connection error: HTTPSConnectionPool(host='192.168.3.244', port=9443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1081)')))
+2026-07-22 13:12:01 [INFO] SN Router: UP — ping ok
+2026-07-22 13:12:01 [INFO] TrueNAS: UP — ping ok
+2026-07-22 13:12:01 [INFO] SN-AD: UP — ping ok
+2026-07-22 13:12:01 [DEBUG] Starting new HTTP connection (1): 192.168.3.11:8989
+2026-07-22 13:12:01 [DEBUG] http://192.168.3.11:8989 "GET / HTTP/1.1" 401 0
+2026-07-22 13:12:01 [INFO] Sonarr: UP — status 401
+2026-07-22 13:12:01 [DEBUG] Starting new HTTP connection (1): 192.168.3.11:7878
+2026-07-22 13:12:01 [DEBUG] http://192.168.3.11:7878 "GET / HTTP/1.1" 401 0
+2026-07-22 13:12:01 [INFO] Radarr: UP — status 401
+2026-07-22 13:12:01 [DEBUG] Starting new HTTP connection (1): 192.168.3.11:8080
+2026-07-22 13:12:01 [DEBUG] http://192.168.3.11:8080 "GET /sabnzbd/login/ HTTP/1.1" 200 1825
+2026-07-22 13:12:01 [INFO] SabNZB: UP — status 200
+2026-07-22 13:12:01 [DEBUG] Starting new HTTP connection (1): 192.168.3.244:80
+2026-07-22 13:12:01 [DEBUG] http://192.168.3.244:80 "GET /admin/login.php HTTP/1.1" 200 7106
+2026-07-22 13:12:01 [INFO] PiHole: UP — status 200
+2026-07-22 13:12:01 [DEBUG] Starting new HTTPS connection (1): 192.168.3.244:9443
+2026-07-22 13:12:01 [WARNING] Portainer: DOWN — connection error: HTTPSConnectionPool(host='192.168.3.244', port=9443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1081)')))
+2026-07-22 13:27:16 [INFO] SN Router: UP — ping ok
+2026-07-22 13:27:16 [INFO] TrueNAS: UP — ping ok
+2026-07-22 13:27:16 [INFO] SN-AD: UP — ping ok
+2026-07-22 13:27:16 [DEBUG] Starting new HTTP connection (1): 192.168.3.11:8989
+2026-07-22 13:27:16 [DEBUG] http://192.168.3.11:8989 "GET / HTTP/1.1" 401 0
+2026-07-22 13:27:16 [INFO] Sonarr: UP — status 401
+2026-07-22 13:27:16 [DEBUG] Starting new HTTP connection (1): 192.168.3.11:7878
+2026-07-22 13:27:16 [DEBUG] http://192.168.3.11:7878 "GET / HTTP/1.1" 401 0
+2026-07-22 13:27:16 [INFO] Radarr: UP — status 401
+2026-07-22 13:27:16 [DEBUG] Starting new HTTP connection (1): 192.168.3.11:8080
+2026-07-22 13:27:16 [DEBUG] http://192.168.3.11:8080 "GET /sabnzbd/login/ HTTP/1.1" 200 1825
+2026-07-22 13:27:16 [INFO] SabNZB: UP — status 200
+2026-07-22 13:27:16 [DEBUG] Starting new HTTP connection (1): 192.168.3.244:80
+2026-07-22 13:27:16 [DEBUG] http://192.168.3.244:80 "GET /admin/login.php HTTP/1.1" 200 7106
+2026-07-22 13:27:16 [INFO] PiHole: UP — status 200
+2026-07-22 13:27:16 [DEBUG] Starting new HTTPS connection (1): 192.168.3.244:9443
+2026-07-22 13:27:16 [WARNING] Portainer: DOWN — connection error: HTTPSConnectionPool(host='192.168.3.244', port=9443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1081)')))
+2026-07-22 13:28:01 [INFO] SN Router: UP — ping ok
+2026-07-22 13:28:01 [INFO] TrueNAS: UP — ping ok
+2026-07-22 13:28:01 [INFO] SN-AD: UP — ping ok
+2026-07-22 13:28:01 [DEBUG] Starting new HTTP connection (1): 192.168.3.11:8989
+2026-07-22 13:28:01 [DEBUG] http://192.168.3.11:8989 "GET / HTTP/1.1" 401 0
+2026-07-22 13:28:01 [INFO] Sonarr: UP — status 401
+2026-07-22 13:28:01 [DEBUG] Starting new HTTP connection (1): 192.168.3.11:7878
+2026-07-22 13:28:01 [DEBUG] http://192.168.3.11:7878 "GET / HTTP/1.1" 401 0
+2026-07-22 13:28:01 [INFO] Radarr: UP — status 401
+2026-07-22 13:28:01 [DEBUG] Starting new HTTP connection (1): 192.168.3.11:8080
+2026-07-22 13:28:01 [DEBUG] http://192.168.3.11:8080 "GET /sabnzbd/login/ HTTP/1.1" 200 1825
+2026-07-22 13:28:01 [INFO] SabNZB: UP — status 200
+2026-07-22 13:28:01 [DEBUG] Starting new HTTP connection (1): 192.168.3.244:80
+2026-07-22 13:28:01 [DEBUG] http://192.168.3.244:80 "GET /admin/login.php HTTP/1.1" 200 7106
+2026-07-22 13:28:01 [INFO] PiHole: UP — status 200
+2026-07-22 13:28:01 [DEBUG] Starting new HTTPS connection (1): 192.168.3.244:9443
+2026-07-22 13:28:01 [DEBUG] https://192.168.3.244:9443 "GET / HTTP/1.1" 200 None
+2026-07-22 13:28:01 [INFO] Portainer: UP — status 200
+2026-07-22 13:28:01 [DEBUG] Starting new HTTPS connection (1): discord.com:443
+2026-07-22 13:28:02 [DEBUG] https://discord.com:443 "POST /api/webhooks/1525340891005325382/CxP0EWe8AH_Ak8irR4F6ydjdPM0OpfSnIFBRv1_ud9Q46-2k-Emef-YoSc5pWCnpOX69 HTTP/1.1" 204 0
